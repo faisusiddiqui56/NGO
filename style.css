@@ -1,0 +1,419 @@
+*{
+  margin: 0;
+  padding: 0;  
+}
+.navbar {
+    background: #ffffff;
+    padding: 15px 0;
+    height: 60px;
+}
+
+.navbar-brand {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.nav-link {
+    color: #333;
+    font-weight: 500;
+    padding: 10px 18px;
+    transition: 0.3s;
+}
+
+ul li:first-child {
+    background-color: rgb(21, 179, 241);
+    height: 80%;
+}
+
+span {
+    width: 22px;
+    height: 22px;
+    background: #ec5802;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+#square {
+    width: 22px;
+    height: 23px;
+    border-radius: 0;
+    background: #1aa3c8;
+    display: inline-block;
+}
+
+.nav-link.active-custom {
+    background: #1aa3c8;
+    color: #fff !important;
+    border-radius: 4px;
+}
+
+.nav-link.active-custom:hover {
+    background-color: red;
+}
+
+/* .nav-link:hover {
+    color: red !important;
+}  */
+
+.blog-btn {
+    background: #f36f45;
+    color: #fff !important;
+    padding: 8px 18px;
+    display: flex;
+    align-items: center;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.blog-btn:hover {
+    background: #d95c35;
+}
+
+
+.search-icon {
+    width: 35px;
+    height: 35px;
+    background: #f36f45;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 16px;
+}
+
+.search-icon:hover {
+    background: #d95c35;
+}
+
+.about {
+    position: relative;
+    height: 70vh;
+    background: url(Images/sunset-sky.jpg) no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#fs a {
+    background-color: #e65e03;
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+}
+
+#fs a:hover {
+    background-color: rebeccapurple;
+    color: white;
+}
+
+.content {
+    position: relative;
+    z-index: 2;
+}
+
+.content h1 {
+    font-size: 55px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.content p {
+    font-size: 18px;
+    margin: 20px auto;
+    max-width: 650px;
+    color: white;
+}
+
+.btn-custome {
+    background: #f36f45;
+    color: #fff;
+    padding: 12px 35px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.services {
+    padding: 10px;
+    background: #f4f4f4;
+    position: relative;
+    text-align: center;
+}
+
+.services-title {
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1aa3c8;
+    color: #fff;
+    padding: 8px 25px;
+    font-weight: 600;
+    border-radius: 10px;
+}
+
+.service-icon {
+    width: 60px;
+    height: 60px;
+    margin: auto;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #1aa3c8, #0f6b8d);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    color: #fff;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.service-icon:hover {
+    transform: translateY(-8px);
+}
+
+.service-box h5 {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.service-box p {
+    font-size: 14px;
+    color: #666;
+    max-width: 250px;
+    margin: auto;
+}
+
+.portfolio-section {
+    background: #2f3f4f;
+    padding: 10px 0;
+    color: #fff;
+}
+
+.portfolio-header {
+    margin-bottom: 60px;
+}
+
+.portfolio-title {
+    color: #f36f45;
+    font-weight: 700;
+}
+
+.more-btn {
+    background: #1aa3c8;
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.more-btn:hover {
+    background: #1485a5;
+    color: #fff;
+}
+
+.portfolio-card {
+    position: relative;
+    overflow: hidden;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #fff;
+}
+
+.portfolio-card img {
+    width: 50%;
+    height: 70%;
+    display: block;
+}
+
+.details-btn {
+    border: 1px solid #fff;
+    padding: 8px 18px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.details-btn:hover {
+    background: #fff;
+    color: #000;
+}
+
+.portfolio-text {
+    margin-top: 20px;
+}
+
+.portfolio-text h6 {
+    color: #f36f45;
+    font-weight: 600;
+}
+
+.portfolio-text p {
+    font-size: 14px;
+    color: #ccc;
+}
+
+.offer-section {
+    padding: 20px 0;
+    background: #e9e9eb;
+    text-align: center;
+}
+
+.section-title {
+    font-weight: 700;
+    color: #1aa3c8;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.section-subtext {
+    max-width: 700px;
+    margin: auto;
+    color: #666;
+    margin-bottom: 60px;
+}
+
+.offer-box h5 {
+    color: #1aa3c8;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.offer-box p {
+    font-size: 14px;
+    color: #555;
+}
+
+.details-btn {
+    background: #1aa3c8;
+    color: #fff;
+    padding: 6px 18px;
+    border-radius: 4px;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.details-btn:hover {
+    background: #1485a5;
+    color: #fff;
+}
+
+.testimonial-section {
+    padding: 10px 0;
+    background: #ececf08f;
+    text-align: center;
+}
+
+.testimational-quote {
+    font-size: 24px;
+    font-weight: 500;
+    max-width: 800px;
+    margin: 30px auto;
+    color: #333;
+}
+
+.testimonial-name {
+    color: #f36f45;
+    /* font-weight:600; */
+    margin-bottom: 40px;
+
+}
+
+.testimonial-img {
+    width: 50px;
+    height: 50px;
+    border: 1px solid;
+    border-radius: 50%;
+    margin: 0 5px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: 0.3s;
+}
+
+.testimonial-img.active {
+    filter: grayscale(0%);
+    transform: scale(1.1);
+}
+
+@media(max-width:768px) {
+    .testimonial-quote {
+        font-size: 18px;
+        padding: 0 15px;
+    }
+}
+
+.footer-section {
+    background: #2f3f4f;
+    color: #ccc;
+    padding: 80px 0;
+}
+
+.footer-title{
+    color: white;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.footer-section p,
+.footer-section li {
+    font-size: 14px;
+}
+
+.footer-section a {
+    color: #1aa3c8;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    text-decoration: underline;
+}
+.newsletter-input {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    margin: 10px 0;
+}
+
+.signup-btn {
+    background: #1aa3c8;
+    color: #fff;
+    padding: 6px 18px;
+    border: none;
+    border-radius: 4px;
+}
+
+.signup-btn:hover {
+    background: #1485a5;
+}
+.project-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.project-box {
+    width: 60px;
+    height: 60px;
+    background: #ddd;
+    margin-right: 15px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.contact-item i {
+    font-size: 18px;
+    color: #1aa3c8;
+    margin-right: 15px;
+}
+.zero{
+    font-size: 12px;
+}
+
+hr {
+    border-color: rgba(255, 255, 255, 0.1);
+}
